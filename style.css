@@ -1,0 +1,138 @@
+:root {
+  --bg: #06250d;          
+  --bg-soft: #02170ecc;
+  --card: #020617;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --accent: #9fd6c2;      
+  --border: rgba(255,255,255,0.08);
+
+  --radius: 12px;
+  --slow: 900ms ease;
+  --fast: 300ms ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.6;
+}
+
+.container {
+  width: 100%;
+  max-width: 560px;
+  padding: 2.5rem 2rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.intro {
+  color: var(--muted);
+  margin-bottom: 2.5rem;
+}
+
+form {
+  display: grid;
+  gap: 1.5rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+input {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.8rem;
+  color: var(--text);
+  font-size: 1rem;
+  transition: border var(--fast);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+button {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.2rem;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background var(--fast), border var(--fast);
+}
+
+button:hover {
+  background: rgba(255,255,255,0.04);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+#results {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 0.8rem;
+}
+
+#results p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+#results strong {
+  color: var(--text);
+  font-weight: 500;
+}
+
+#results {
+  animation: fadeIn var(--slow);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

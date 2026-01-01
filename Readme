@@ -1,0 +1,79 @@
+# How Much Is My Time Worth?
+
+A simple calculator that reveals the real hourly value of work after
+unpaid time and commuting are included.
+
+No advice.  
+No motivation.  
+Just the math.
+
+---
+
+## What This Tool Does
+
+Most salary calculators only divide income by paid hours.
+
+This tool includes:
+- unpaid overtime
+- commuting time
+- total hours given per month
+
+The result is a more honest hourly value.
+
+---
+
+## What This Tool Is Not
+
+- Not a productivity tool
+- Not career advice
+- Not a budgeting app
+- Not a performance tracker
+
+It doesn’t tell users what to do with the result.
+
+---
+
+## Why I Built This
+
+Unpaid labor and commuting are often treated as invisible.
+I wanted to make these costs visible using transparent assumptions
+and calm design — without judgment or persuasion.
+
+---
+
+## How It Works
+
+1. The user enters basic work information
+2. The calculator includes unpaid and commuting time
+3. The interface displays:
+   - real hourly value
+   - total time given
+   - unpaid time per month
+
+No data is stored.
+
+---
+
+## Design Principles
+
+- Numbers without shame
+- Calm presentation
+- No gamification
+- No dark patterns
+
+---
+
+## Tech Stack
+
+- HTML
+- CSS (custom properties)
+- Vanilla JavaScript
+
+All calculations run client-side.
+
+---
+
+## Final Note
+
+Numbers don’t judge.  
+They only reveal.

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Worth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+  <h1>How much is my time worth?</h1>
+  <p class="intro">
+    Income is easy to calculate.<br>
+    Time loss is not.
+  </p>
+
+  <form id="calculator">
+    <label>
+      Monthly income (after tax)
+      <input type="number" required>
+    </label>
+
+    <label>
+      Workdays per month
+      <input type="number" value="22">
+    </label>
+
+    <label>
+      Hours per workday
+      <input type="number" value="8">
+    </label>
+
+    <label>
+      Daily commute (hours)
+      <input type="number" step="0.1">
+    </label>
+
+    <label>
+      Unpaid overtime (hours/week)
+      <input type="number" step="0.1">
+    </label>
+
+    <button type="submit">Calculate my reality</button>
+  </form>
+
+  <section id="results" hidden></section>
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
